@@ -1,0 +1,8 @@
+{
+  "appId": "com.billingwifiku.app",
+  "appName": "Billing Wifiku",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#ffffff"
+  }
+}
